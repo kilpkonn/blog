@@ -18,12 +18,6 @@
   <link rel="stylesheet" href="{{ get_url(path="style.css") }}">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" rel="stylesheet">
   <title>{% block title %}{{ config.title }}{% endblock title %}</title>
-  {% if config.generate_feed %}
-  {% block rss %}
-  <link rel="alternate" type="application/rss+xml" title="{{ config.title }}" href="{{ get_url(path="rss.xml",
-    trailing_slash=false, lang=lang) }}">
-  {% endblock rss %}
-  {% endif %}
   {% block extra_head %}
   {% endblock extra_head %}
 </head>
@@ -32,7 +26,7 @@
   <div id="sidebar" class="animated fadeInDown">
     <div class="logo-title">
       <div class="title">
-        <img src={{ get_url(path="images/logo@2x.png" ) }} style="width:255px;border-radius:15px;" alt="logo" />
+        <img src={{ get_url(path="images/logo@2x.png" ) }} style="width:127px;" alt="logo" />
         <h3><a href="{{ get_url(path="@/_index.md", lang=lang) }}">{{ config.title }}</a></h3>
         <div class="description">
           <p>{{ config.description }}</p>
@@ -43,6 +37,9 @@
       {%- if config.extra.social.github -%}
       <li><a href="https://github.com/{{ config.extra.social.github }}" aria-label="Go to Github profile page"><i class="fab fa-github"></i></a></li>
       {%- endif -%}
+      {%- if config.extra.social.gitlab -%}
+      <li><a href="https://gitlab.com/{{ config.extra.social.gitlab }}" aria-label="Go to Gitlab profile page"><i class="fab fa-gitlab"></i></a></li>
+      {%- endif -%}
       {%- if config.extra.social.stackoverflow -%}
       <li>
         <a href="https://stackoverflow.com/users/{{ config.extra.social.stackoverflow }}" aria-label="Go to StackOverflow profile page">
@@ -52,6 +49,11 @@
       {%- endif -%}
       {%- if config.extra.social.twitter -%}
       <li><a href="https://twitter.com/{{ config.extra.social.twitter }}" aria-label="Go to Twitter profile page"><i class="fab fa-twitter"></i></a></li>
+      {%- endif -%}
+      {%- if config.extra.social.mastodon -%}
+      <li><a rel="me" href="https://{{ config.extra.social.mastodon }}"
+                      aria-label="Go to Mastodon profile page"><i class="fab fa-mastodon"></i></a>
+      </li>
       {%- endif -%}
       {% if config.extra.social.facebook -%}
       <li><a href="https://www.facebook.com/{{ config.extra.social.facebook }}" aria-label="Go to FaceBook profile page"><i class="fab fa-facebook"></i></a></li>
@@ -86,21 +88,20 @@
   <div id="main">
     <div class="page-top animated fadeInDown">
       <div class="nav">
-        {% set current_url_str = current_url | as_str %}
-        {% set language_site_base = get_url(path="@/_index.md", lang=lang) | as_str %}
-        {% set language_site_path_without_prefix = current_url | trim_start_matches(pat=language_site_base) |
-        trim_end_matches(pat="/") %}
+        {% set current_url_str = current_url | str %}
+        {% set language_site_base = get_url(path="@/_index.md", lang=lang) | str %}
+        {% set language_site_path_without_prefix = current_url | trim_start(pat=language_site_base) | trim_end(pat="/") %}
         {% set language_site_path = '/' ~ language_site_path_without_prefix %}
-        <li><a {% if language_site_path=="/" or language_site_path is starting_with("/page/") %}class="current" {% endif
+        <li><a {% if language_site_path=="/" or language_site_path is starting_with(pat="/page/") %}class="current" {% endif
             %} href="{{ get_url(path="@/_index.md", lang=lang) }}">{{ trans(key="home", lang=lang) }}</a></li>
-        <li><a {% if language_site_path is starting_with("/about") %}class="current" {% endif %} href="{{ get_url(path="@/about/_index.md", lang=lang) }}">{{ trans(key="about", lang=lang) }}</a></li>
+        <li><a {% if language_site_path is starting_with(pat="/about") %}class="current" {% endif %} href="{{ get_url(path="@/about/_index.md", lang=lang) }}">{{ trans(key="about", lang=lang) }}</a></li>
         {%- if config.extra.show.tags -%}
-        <li><a {% if language_site_path is starting_with("/tags") %}class="current" {% endif %} href="{{ get_url(path="@/_index.md", lang=lang) }}tags">{{ trans(key="tags", lang=lang) }}</a></li>
+        <li><a {% if language_site_path is starting_with(pat="/tags") %}class="current" {% endif %} href="{{ get_url(path="@/_index.md", lang=lang) }}tags">{{ trans(key="tags", lang=lang) }}</a></li>
         {%- endif -%}
-        <li><a {% if language_site_path is starting_with("/archive") %}class="current" {% endif %}
+        <li><a {% if language_site_path is starting_with(pat="/archive") %}class="current" {% endif %}
             href="{{ get_url(path="@/archive/_index.md", lang=lang) }}">{{ trans(key="archive", lang=lang) }}</a></li>
         {%- if config.extra.show.links -%}
-        <li><a {% if language_site_path is starting_with("/links") %}class="current" {% endif %} href="{{ get_url(path="@/links/_index.md", lang=lang) }}">{{ trans(key="links", lang=lang) }}</a></li>
+        <li><a {% if language_site_path is starting_with(pat="/links") %}class="current" {% endif %} href="{{ get_url(path="@/links/_index.md", lang=lang) }}">{{ trans(key="links", lang=lang) }}</a></li>
         {%- endif -%}
       </div>
       <div class="information">
@@ -117,8 +118,7 @@
           <button onclick="showLanguages()" aria-label="show languages"><i class="fas fa-globe"></i></button>
           <div id="languages" style="display: none">
             {% for language_name, language in config.languages %}
-            <a onclick="window.location.href='{{ get_url(path="@/about/_index.md", lang=language_name) |
-              trim_end_matches(pat='about/' )}}'"> {{ trans(key="language_name", lang=language_name) }} </a>
+            <a onclick="window.location.href='{{ get_url(path="@/about/_index.md", lang=language_name) | trim_end(pat='about/') }}'"> {{ trans(key="language_name", lang=language_name) }} </a>
             {% endfor %}
           </div>
         </div>
