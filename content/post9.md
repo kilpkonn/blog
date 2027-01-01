@@ -15,7 +15,7 @@ Luckily it did rebound.
 
 Performance of each stock I had can be seen in the Figure below.
 
-![img](../files/2026-overview.png)
+![img](/images/2026-overview.png)
 
 # Dividends and interests
 
@@ -25,12 +25,12 @@ I managed to achieve that by earning 4.1k € which is slightly more than the ta
 # Overall performance
 It was not a good year, but stocks didn't go down either.
 As the volatility is high I'm afraid of big drop coming soon, but I've been waiting that for a long time so we'll see what future brings.
-![img](../files/2026-total.png)
+![img](/images/2026-total.png)
 
 # Portfolio distribution
 Here is the overview of my portfolio as of 31st December 2026.
 RBI is money, IUTE is only so high because I bought a week before interest payment so will come down the next year.
-![img](../files/2026-past-distribution.png)
+![img](/images/2026-past-distribution.png)
 
 # Key indicators
 **Profit:** 13.3k €  
@@ -43,6 +43,6 @@ RBI is money, IUTE is only so high because I bought a week before interest payme
 
 # Goals
 2026 - 180k  
-2027 - 220k
-2028 - 260k
-2029 - 310k
+2027 - 220k  
+2028 - 260k  
+2029 - 310k  

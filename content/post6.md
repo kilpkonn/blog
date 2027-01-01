@@ -18,7 +18,7 @@ in the indexes again.
 
 Performance of each stock I had can be seen in the Figure below.
 
-![img](../files/2024-overview.png)
+![img](/images/2024-overview.png)
 
 # Dividends and interests
 
@@ -41,7 +41,7 @@ Overall I invested ~23.6k € while the portfolio increased by 33.7k € so in t
 During the year the dividend yield decreased to 3.7% which is expected as I focused more on growth stocks.
 
 The overall performance as well as money put in and taken out (dividends) can be seen in the Figure below.
-![img](../files/2024-total.png)
+![img](/images/2024-total.png)
 
 # Portfolio distribution
 Here is the overview of my portfolio as of 31st December 2024.
@@ -49,7 +49,7 @@ From the Figure below we can see that RBI has kept its pace, but was also joined
 Last of them I also decided to bet on bigger, so the total wins are affected by it quite a bit.
 
 Sadly quite many of the Estonian companies are struggling due to bad economical politics and are still on the negative side.
-![img](../files/2024-past-distribution.png)
+![img](/images/2024-past-distribution.png)
 
 # Key indicators
 **Profit:** 10.1k €  

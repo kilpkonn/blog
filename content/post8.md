@@ -13,7 +13,7 @@ KER.WA showed huge gains that then later diminished so was sideways overall.
 
 Performance of each stock I had can be seen in the Figure below.
 
-![img](../files/2025-overview.png)
+![img](/images/2025-overview.png)
 
 # Dividends and interests
 
@@ -24,11 +24,11 @@ Most of it came from the stocks I already had brought previously as I mainly bou
 # Overall performance
 It was a good year, nothing else to say.
 Didn't do anything special myself, but numbers start adding up...
-![img](../files/2025-total.png)
+![img](/images/2025-total.png)
 
 # Portfolio distribution
 Here is the overview of my portfolio as of 31st December 2025.
-![img](../files/2025-past-distribution.png)
+![img](/images/2025-past-distribution.png)
 
 # Key indicators
 **Profit:** 22.6k €  
@@ -42,5 +42,5 @@ Here is the overview of my portfolio as of 31st December 2025.
 # Goals
 2025 - 130k  
 2026 - 175k  
-2027 - 210k
-2028 - 250k
+2027 - 210k  
+2028 - 250k  

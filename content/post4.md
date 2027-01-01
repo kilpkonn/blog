@@ -21,7 +21,7 @@ Towards the end of the year I decided to avoid purchasing Estonian stocks tho du
 
 Performance of each stock I had can be seen in the Figure below.
 
-![img](../files/2023-overview.png)
+![img](/images/2023-overview.png)
 
 # Dividends and interests
 
@@ -43,13 +43,13 @@ Overall I invested ~17.9k eur while the portfolio increased by 21.6k eur so in t
 During the year I managed to have dividend yield of 3.8% which is not much, but still decent.
 
 The overall performance as well as money put in and taken out (dividends) can be seen in the Figure below.
-![img](../files/2023-total.png)
+![img](/images/2023-total.png)
 
 # Portfolio distribution
 Here is the overview of my portfolio as of 31st December 2023.
 From the Figure below we can see that RBI has been money as even tho I've had it for couple of months I've earned over 20% profit.
 That is not sustainable tho, so I guess we'll never see that 130% increase in a year the graph shows.
-![img](../files/2023-past-distribution.png)
+![img](/images/2023-past-distribution.png)
 
 # Key indicators
 **Profit:** 3.7k €  

@@ -27,7 +27,7 @@ All in all I invested in multiple individual stocks, mainly dividend stocks in B
 
 Performance of each stock I had can be seen in the Figure below.
 
-![img](../files/2022-overview.png)
+![img](/images/2022-overview.png)
 
 # Dividends and interests
 
@@ -53,14 +53,14 @@ Overall I invested ~15,7k eur while the portfolio increased by 12.5k eur so in t
 During the year I managed to have dividend yield of 2.5% which is not much, but still slightly more than SP500.
 
 The overall performance as well as money put in and taken out (dividends) can be seen in the Figure below.
-![img](../files/2022-total.png)
+![img](/images/2022-total.png)
 
 # Portfolio distribution
 Here is the overview of my portfolio as of 31st December 2022.
 From the Figure below we can see that Šiauliu bankas has been quite a money pot for me this year as I managed to start buying it near bottom in the summer.
 Also the Leo Vegas turned out to be all right investment in the end as I managed to sell it at ~60% higher price than what it had via takeover.
 From the negative side the Silvano Fashion Group definitely stands out as it has dropped roughly 50% since the Ukraine invasion.
-![img](../files/2022-past-distribution.png)
+![img](/images/2022-past-distribution.png)
 
 # Key indicators
 **Profit:** -3.2k €  
@@ -75,4 +75,4 @@ From the negative side the Silvano Fashion Group definitely stands out as it has
 2022 - 45k  
 2023 - 60k  
 2024 - 75k  
-2025 - 95k  
+2025 - 95k      
